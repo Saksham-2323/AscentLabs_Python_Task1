@@ -95,6 +95,7 @@ Goodbye! May your answers be ever in your favour.
 ```
 
 ## Screenshot
+<img width="1185" height="702" alt="Screenshot 2026-12-16 005925" src="https://github.com/user-attachments/assets/689c1454-15cd-4319-aace-8a3c414ea4c1" />
 
 <img width="1185" height="667" alt="image" src="https://github.com/user-attachments/assets/23a1939e-dae0-4dd8-99e4-c1e70801a60a" />
 
