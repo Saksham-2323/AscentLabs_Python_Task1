@@ -16,7 +16,7 @@ replies with a randomly chosen answer, and it keeps going until you type `quit`.
 Requires Python 3.6 or newer. No extra packages needed.
 
 ```bash
-git clone https://github.com/<your-username>/AscentLabs_Python_Task1.git
+git clone https://github.com/Saksham-2323/AscentLabs_Python_Task1.git
 cd AscentLabs_Python_Task1
 python magic_8_ball.py
 ```
