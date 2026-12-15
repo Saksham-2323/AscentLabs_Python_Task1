@@ -43,14 +43,14 @@ Pick a response style:
   2. Funny
   3. Serious
   4. Motivational
-Style (name or number, Enter for classic): 
-Style set to Classic.
+Style (name or number, Enter for classic): 2
+Style set to Funny.
 
-Your question: Will I pass my exam?
-Magic 8-Ball says: Yes, definitely
+Your question: whats your name?
+Magic 8-Ball says: Absolutely! (Terms and conditions may apply)
 
-Your question: 
-The ball can't answer silence. Please type a question.
+Your question: really
+Magic 8-Ball says: My crystal ball is buffering... try again
 
 Your question: style
 
@@ -62,16 +62,42 @@ Pick a response style:
 Style (name or number, Enter for classic): 4
 Style set to Motivational.
 
-Your question: Should I take the job?
-Magic 8-Ball says: Believe in yourself, you've got this
+Your question: how to study?
+Magic 8-Ball says: Keep going, progress beats perfection
 
-Your question: QUIT
+Your question: whats the mantra to win in life
+Magic 8-Ball says: Yes, and you're ready for it
+
+Your question: where to start
+Magic 8-Ball says: Take the first step and the path will appear
+
+Your question: style
+
+Pick a response style:
+  1. Classic
+  2. Funny
+  3. Serious
+  4. Motivational
+Style (name or number, Enter for classic): 3
+Style set to Serious.
+
+Your question: how to study
+Magic 8-Ball says: More information is needed before deciding
+
+Your question: like what
+Magic 8-Ball says: The evidence strongly supports it
+
+Your question: 9
+Magic 8-Ball says: The evidence strongly supports it
+
+Your question: quit
 Goodbye! May your answers be ever in your favour.
 ```
 
 ## Screenshot
 
-*(Add your own terminal screenshot here, e.g. `![demo](screenshot.png)`)*
+<img width="1185" height="667" alt="image" src="https://github.com/user-attachments/assets/23a1939e-dae0-4dd8-99e4-c1e70801a60a" />
+
 
 ## Project structure
 
